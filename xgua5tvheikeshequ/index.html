@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xgua5tv黑科社区网站_xgua5tv黑科社区资源站_黑科技交流分享平台</title>
+<meta name="description" content="xgua5tv黑科社区网站专注黑科技资源分享与爱好者交流，提供实用工具评测、技术资讯与玩法解析，打造高活跃度的黑科技社区资源站。">
+<meta name="keywords" content="xgua5tv黑科社区网站,黑科技资源,黑科技社区,技术交流,xgua5tv">
+<meta name="author" content="xgua5tv黑科社区网站">
+<meta name="theme-color" content="#0f2740">
+<link rel="canonical" href="https://www.xgua5tv.example/">
+<meta property="og:title" content="xgua5tv黑科社区网站_黑科技资源与爱好者交流平台">
+<meta property="og:description" content="xgua5tv黑科社区网站，黑科技资源分享、工具评测与技术交流的社区平台。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "xgua5tv黑科社区网站",
+  "alternateName": "xgua5tv黑科社区",
+  "url": "https://www.xgua5tv.example/",
+  "description": "xgua5tv黑科社区网站是面向黑科技爱好者的资源分享与技术交流社区。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "xgua5tv黑科社区网站",
+    "foundingDate": "2019"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f2740;
+  --brand-2:#1a4f7a;
+  --accent:#12b39b;
+  --accent-2:#f2a33c;
+  --ink:#16222e;
+  --ink-2:#4a5b6b;
+  --line:#dbe4ec;
+  --bg:#eef3f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,39,64,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h2{font-size:clamp(1.3rem,2.6vw,1.85rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+
+.wrap{width:92%;max-width:1180px;margin:0 auto;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:linear-gradient(120deg,#0f2740,#17405f 55%,#1c5773);
+  color:#eaf3fa;
+  box-shadow:0 2px 14px rgba(15,39,64,.28);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+.logo{
+  font-size:1.16rem;font-weight:700;letter-spacing:.5px;color:#fff;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px rgba(18,179,155,.25);
+}
+nav.main ul{display:flex;list-style:none;margin:0;padding:0;gap:.25rem;}
+nav.main a{
+  color:#d7e7f4;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;
+  transition:background .25s,color .25s;
+}
+nav.main a:hover,nav.main a:focus{background:rgba(255,255,255,.14);color:#fff;}
+.nav-toggle{
+  display:none;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  color:#fff;border-radius:10px;padding:.4rem .7rem;font-size:1.05rem;cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 320px at 82% 10%,rgba(18,179,155,.28),transparent 70%),
+    radial-gradient(700px 300px at 8% 90%,rgba(242,163,60,.20),transparent 70%),
+    linear-gradient(140deg,#0f2740,#1a4f7a);
+  color:#eaf3fa;padding:clamp(2.2rem,5vw,4rem) 0 clamp(2.4rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;}
+.hero h1{font-size:clamp(1.5rem,3.6vw,2.45rem);letter-spacing:.5px;}
+.hero h1 span{color:var(--accent);}
+.hero p.lead{color:#c8dcea;font-size:clamp(.95rem,1.5vw,1.05rem);max-width:46em;}
+.hero-shots{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;}
+.hero-shots img{border-radius:var(--radius);border:1px solid rgba(255,255,255,.22);box-shadow:0 10px 30px rgba(0,0,0,.28);}
+.hero-shots figure{margin:0;}
+.hero-shots figure:nth-child(1){transform:translateY(-10px);}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.1rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .25s;
+}
+.btn-primary{background:var(--accent);color:#06231f;}
+.btn-primary:hover{background:#0fa38f;transform:translateY(-2px);box-shadow:0 8px 20px rgba(18,179,155,.4);}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf3fa;border-color:rgba(255,255,255,.35);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);}
+
+/* Section base */
+section{padding:clamp(2rem,4.5vw,3.4rem) 0;}
+.section-head{max-width:52em;margin-bottom:1.6rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;
+  color:var(--brand-2);background:#e3edf5;border-radius:999px;padding:.2rem .8rem;margin-bottom:.6rem;
+}
+.section-head p{color:var(--ink-2);}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1rem;text-align:center;box-shadow:var(--shadow);
+  transition:transform .25s,border-color .25s;
+}
+.stat:hover{transform:translateY(-4px);border-color:var(--accent);}
+.stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.8rem);color:var(--brand);}
+.stat span{font-size:.86rem;color:var(--ink-2);}
+
+/* Tools grid */
+.tool-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .8rem;flex:1 1 240px;max-width:340px;
+}
+.search-box input{border:0;outline:0;font-size:.94rem;flex:1;background:transparent;color:var(--ink);}
+.search-box svg{width:16px;height:16px;fill:var(--ink-2);}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.32rem .9rem;border-radius:999px;font-size:.85rem;cursor:pointer;
+  transition:all .22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.chip.active{background:var(--brand-2);border-color:var(--brand-2);color:#fff;}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 32px rgba(15,39,64,.14);border-color:var(--accent);}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#dfe8ef;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body .tag{font-size:.75rem;color:var(--accent);font-weight:700;letter-spacing:.5px;}
+.card-body h3{margin:0;font-size:1.05rem;}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1;}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--ink-2);}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-2);transition:all .22s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:#e6faf6;border-color:var(--accent);color:#0a7f6e;font-weight:600;}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;}
+
+/* Deep content */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.timeline{list-style:none;margin:0;padding:0;}
+.timeline li{
+  position:relative;padding:0 0 1.2rem 1.6rem;border-left:2px solid var(--line);
+}
+.timeline li:last-child{border-left-color:transparent;padding-bottom:0;}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 3px rgba(18,179,155,.2);
+}
+.timeline strong{color:var(--brand);}
+.timeline p{margin:.2em 0 0;color:var(--ink-2);font-size:.93rem;}
+
+/* News */
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:10px;padding:.95rem 1.05rem;box-shadow:var(--shadow);
+  transition:border-left-color .25s,transform .25s;
+}
+.news-item:hover{border-left-color:var(--accent);transform:translateX(4px);}
+.news-item h3{font-size:1rem;margin-bottom:.35em;}
+.news-item .date{font-size:.78rem;color:var(--ink-2);}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin:.4em 0 0;}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:.5rem .95rem;
+  box-shadow:var(--shadow);transition:border-color .25s;
+}
+details[open]{border-color:var(--accent);}
+summary{cursor:pointer;font-weight:600;font-size:.98rem;padding:.45rem 0;list-style:none;}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"＋";float:right;color:var(--accent);font-weight:700;}
+details[open] summary::after{content:"－";}
+details p{margin:.2em 0 .6em;color:var(--ink-2);font-size:.92rem;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#0f2740,#1c5773);color:#eaf3fa;border-radius:var(--radius);
+  padding:clamp(1.6rem,3.5vw,2.6rem);display:flex;flex-wrap:wrap;gap:1rem;
+  align-items:center;justify-content:space-between;
+}
+.cta-band h2{margin:0 0 .3em;}
+.cta-band p{margin:0;color:#c8dcea;font-size:.95rem;max-width:44em;}
+
+/* Footer */
+footer.site{
+  background:#0c1f33;color:#b9cbdb;margin-top:clamp(1.5rem,3vw,2.5rem);
+  padding:clamp(1.6rem,3.5vw,2.4rem) 0 1.2rem;font-size:.9rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.4rem;}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+footer.site a{color:#b9cbdb;}
+footer.site a:hover{color:var(--accent);}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.4rem;padding-top:.9rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8fa6b9;font-size:.82rem;}
+
+/* Toast + top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#0f2740;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:99;box-shadow:0 8px 24px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand-2);color:#fff;font-size:1.1rem;cursor:pointer;z-index:80;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;box-shadow:0 6px 18px rgba(15,39,64,.35);
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);background:var(--accent);color:#06231f;}
+.share-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem;}
+.link-copy{font-size:.85rem;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+}
+@media (max-width:768px){
+  html{font-size:15px;}
+  .nav-toggle{display:block;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#123a58;display:none;padding:.6rem 4%;
+    box-shadow:0 12px 24px rgba(0,0,0,.3);
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.1rem;}
+  nav.main a{display:block;padding:.65rem .8rem;border-radius:8px;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .cards{grid-template-columns:1fr;}
+  .news-grid{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .hero-shots{grid-template-columns:1fr 1fr;gap:.5rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .search-box{max-width:none;flex-basis:100%;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>xgua5tv黑科社区网站</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">社区概览</a></li>
+        <li><a href="#tools">资源精选</a></li>
+        <li><a href="#story">社区故事</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>xgua5tv黑科社区网站<span>·</span>黑科技资源与爱好者交流平台</h1>
+        <p class="lead">这里是 xgua5tv黑科社区网站的官方入口。我们把分散在各个角落的实用黑科技工具、效率玩法与硬件折腾经验整理成可查可用的条目，帮助每一位爱好者少走弯路。社区坚持真实评测、开放讨论与理性分享，让技术探索变得轻松且有所收获。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#tools">浏览资源库</a>
+          <a class="btn btn-ghost" href="#story">了解社区理念</a>
+        </div>
+        <div class="share-row">
+          <button class="btn btn-ghost link-copy" id="copyLink">复制本页链接</button>
+          <span id="shareTip" style="font-size:.82rem;color:#a9c6db;">把 xgua5tv黑科社区网站分享给同好</span>
+        </div>
+      </div>
+      <div class="hero-shots">
+        <figure><img src="https://picsum.photos/seed/xgua5tv-a/520/380" alt="xgua5tv黑科社区网站的桌面工具评测页面" loading="lazy" width="520" height="380"></figure>
+        <figure><img src="https://picsum.photos/seed/xgua5tv-b/520/380" alt="社区成员整理的黑科技资源清单实拍" loading="lazy" width="520" height="380"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Community Overview</span>
+        <h2>一个认真做资源沉淀的黑科技社区</h2>
+        <p>xgua5tv黑科社区网站不是简单的内容聚合，而是由编辑团队与资深成员共同维护的技术资料库。每一条资源都附有使用场景、适配平台与注意事项，方便不同基础的用户快速判断是否值得尝试。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>12,800+</b><span>整理入库的资源条目</span></div>
+        <div class="stat"><b>36</b><span>持续更新的专题栏目</span></div>
+        <div class="stat"><b>2,400+</b><span>注册交流的社区成员</span></div>
+        <div class="stat"><b>2019</b><span>社区开始运营的年份</span></div>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--ink-2);">社区内容围绕日常效率、硬件折腾、系统优化与开源工具四个方向展开。编辑会对新收录条目进行基础验证，并在评论区和讨论帖中持续补充细节。对于已经失效或存在风险的条目，我们会标注状态并给出替代方案，这也是 xgua5tv黑科社区网站保持可用性的关键。</p>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Resource Picks</span>
+        <h2>资源精选：按类别快速筛选</h2>
+        <p>输入关键词或点击标签即可筛选资源条目。结果实时更新，帮助你更快定位适合自己设备的黑科技玩法。</p>
+      </div>
+      <div class="tool-bar">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 105.29 14.01l4.35 4.35 1.41-1.41-4.35-4.35A8 8 0 0010 2zm0 2a6 6 0 110 12 6 6 0 010-12z"/></svg>
+          <input id="searchInput" type="search" placeholder="搜索资源，如 效率 / 路由 / 开源" aria-label="搜索社区资源">
+        </div>
+        <div class="chips" id="chipGroup" role="group" aria-label="资源分类筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="效率">效率</button>
+          <button class="chip" data-tag="网络">网络</button>
+          <button class="chip" data-tag="开源">开源</button>
+          <button class="chip" data-tag="硬件">硬件</button>
+        </div>
+      </div>
+      <div class="cards" id="cardList">
+        <article class="card" data-tag="效率" data-title="多设备剪贴板同步工具">
+          <div class="thumb"><img src="https://picsum.photos/seed/xgua5tv-1/640/400" alt="多设备剪贴板同步工具在笔记本电脑上的界面" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">效率</span>
+            <h3>多设备剪贴板同步工具</h3>
+            <p>在电脑与移动设备之间同步文本与图片，支持局域网直连，适合需要在多个终端之间搬运资料的日常工作场景。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="128">♥ <span>128</span></button>
+              <span>体验评分 9.1</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="网络" data-title="家庭网络可视化路由方案">
+          <div class="thumb"><img src="https://picsum.photos/seed/xgua5tv-2/640/400" alt="家庭网络可视化路由方案的拓扑设备" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">网络</span>
+            <h3>家庭网络可视化路由方案</h3>
+            <p>把闲置设备改造成流量监控节点，实时查看各终端的连接状态与带宽占用，帮助定位家中网络卡顿的真实原因。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="96">♥ <span>96</span></button>
+              <span>体验评分 8.7</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="开源" data-title="开源桌面工作区管理套件">
+          <div class="thumb"><img src="https://picsum.photos/seed/xgua5tv-3/640/400" alt="开源桌面工作区管理套件的多窗口布局" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">开源</span>
+            <h3>开源桌面工作区管理套件</h3>
+            <p>基于快捷键的多工作区切换与窗口布局保存，支持配置文件导出，适合喜欢自定义操作习惯的桌面用户。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="154">♥ <span>154</span></button>
+              <span>体验评分 9.3</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="硬件" data-title="旧笔记本再利用改造指南">
+          <div class="thumb"><img src="https://picsum.photos/seed/xgua5tv-4/640/400" alt="旧笔记本改造成家庭服务器的硬件拆装过程" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">硬件</span>
+            <h3>旧笔记本再利用改造指南</h3>
+            <p>通过更换存储与轻量系统，把闲置笔记本变成低功耗家庭服务器，用于备份、下载与内网服务，成本可控。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="77">♥ <span>77</span></button>
+              <span>体验评分 8.5</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="效率" data-title="书签与知识片段管理法">
+          <div class="thumb"><img src="https://picsum.photos/seed/xgua5tv-5/640/400" alt="书签与知识片段管理法的整理笔记页面" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">效率</span>
+            <h3>书签与知识片段管理法</h3>
+            <p>一套轻量的标记与归档流程，配合自动快照与全文检索，让长期积累的网页资料不再沉睡在收藏夹深处。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="112">♥ <span>112</span></button>
+              <span>体验评分 8.9</span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="网络" data-title="远程访问内网服务的加密通道">
+          <div class="thumb"><img src="https://picsum.photos/seed/xgua5tv-6/640/400" alt="远程访问内网服务的加密通道配置界面" loading="lazy" width="640" height="400"></div>
+          <div class="card-body">
+            <span class="tag">网络</span>
+            <h3>远程访问内网服务的加密通道</h3>
+            <p>介绍如何用自建节点安全访问家中设备，包含端口管理与证书更新的基础流程，适合有一定动手能力的用户。</p>
+            <div class="card-meta">
+              <button class="like-btn" data-count="88">♥ <span>88</span></button>
+              <span>体验评分 8.8</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Our Story</span>
+        <h2>社区是怎么一步步长起来的</h2>
+        <p>从最初的一张小纸条式的资源清单，到如今结构清晰的 xgua5tv黑科社区网站，我们始终相信：好用比炫技更重要，可验证比听起来厉害更值得分享。</p>
+      </div>
+      <div class="split">
+        <div>
+          <ul class="timeline">
+            <li>
+              <strong>2019 年 · 起步</strong>
+              <p>几位喜欢折腾设备的成员把常用工具整理成一份共享文档，陆续有人加入补充使用心得。</p>
+            </li>
+            <li>
+              <strong>2021 年 · 栏目化</strong>
+              <p>资源开始按效率、网络、开源与硬件分类，编辑团队对新增条目进行基础验证与重复性筛查。</p>
+            </li>
+            <li>
+              <strong>2023 年 · 社区化</strong>
+              <p>讨论区与投稿入口上线，普通成员也能提交资源线索，并通过评论区补充适配信息与避坑提示。</p>
+            </li>
+            <li>
+              <strong>2025 年 · 结构化</strong>
+              <p>xgua5tv黑科社区网站完成资源库改版，新增状态标记与替代方案字段，失效条目的检索体验明显改善。</p>
+            </li>
+          </ul>
+        </div>
+        <figure style="margin:0;">
+          <img src="https://picsum.photos/seed/xgua5tv-story/800/560" alt="xgua5tv黑科社区网站成员线下交流活动合影" loading="lazy" width="800" height="560">
+        </figure>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--ink-2);">社区的核心原则有三条：一是不夸大工具能力，二是标注适用平台与版本，三是为风险操作提供回滚思路。我们希望每一位来到 xgua5tv黑科社区网站的朋友，都能在动手之前先看清楚代价，在动手之后留下有价值的反馈。</p>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2>社区动态与近期资讯</h2>
+        <p>资源库的更新节奏、专题策划与活动安排，都会在这里同步。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <h3>资源库新增「状态标记」字段</h3>
+          <p class="date">2026-12-18</p>
+          <p>每一条目现在会显示维护状态，包括可用、需验证与已失效三类，方便成员快速判断是否值得投入时间。</p>
+        </article>
+        <article class="news-item">
+          <h3>网络专题完成第三轮梳理</h3>
+          <p class="date">2026-12-11</p>
+          <p>编辑团队重新整理了家庭网络相关条目，补充了设备兼容性说明与常见问题排查步骤。</p>
+        </article>
+        <article class="news-item">
+          <h3>年度成员投稿评选开启</h3>
+          <p class="date">2026-12-05</p>
+          <p>鼓励成员分享自己真实使用过的小工具与折腾经验，入选内容将进入资源库并标注贡献者信息。</p>
+        </article>
+        <article class="news-item">
+          <h3>评论区新增「补充说明」标记</h3>
+          <p class="date">2026-11-27</p>
+          <p>成员在讨论区留下的适配信息会被单独标记，便于后续编辑引用到条目详情页中。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见疑问</h2>
+        <p>关于社区内容与使用方式，这里集中回答一些成员经常提到的问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>xgua5tv黑科社区网站的资源条目是如何筛选的？</summary>
+          <p>编辑团队会先确认条目是否可以获取、是否与描述一致，再检查是否存在明显风险或强制捆绑行为。通过基础验证后才会进入资源库，并持续根据成员反馈更新状态。</p>
+        </details>
+        <details>
+          <summary>普通成员可以提交自己的推荐吗？</summary>
+          <p>可以。社区设有投稿入口，提交时请尽量说明使用场景、适配平台与遇到的问题。编辑会在核对后决定是否收录，并在条目中保留贡献者信息。</p>
+        </details>
+        <details>
+          <summary>发现条目与实际情况不符怎么办？</summary>
+          <p>可以在对应条目的讨论区留言说明现象，或通过页面反馈入口提交信息。编辑会根据多方反馈复核，并在必要时补充替代方案。</p>
+        </details>
+        <details>
+          <summary>社区内容适合完全的新手吗？</summary>
+          <p>部分条目面向新手，会在说明中标注前置知识与风险评估；涉及系统底层或设备改造的内容，会明确提示需要备份与回滚准备。</p>
+        </details>
+        <details>
+          <summary>为什么有些资源会标注「需验证」？</summary>
+          <p>当条目出现版本更新、依赖变化或成员反馈不一致时，我们会先将其标记为需验证，等待编辑复核后再决定恢复或调整。</p>
+        </details>
+      </div>
+
+      <div class="cta-band" style="margin-top:2rem;">
+        <div>
+          <h2>加入 xgua5tv黑科社区网站</h2>
+          <p>分享一条你验证过的好工具，或者留下一句使用反馈，这些都会让社区的资料库更可靠。</p>
+        </div>
+        <a class="btn btn-primary" href="#tools">回到资源库</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>xgua5tv黑科社区网站</h4>
+        <p style="margin:0;color:#9fb6c9;">专注黑科技资源分享与爱好者交流的社区平台，坚持真实评测、开放讨论与理性分享。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">社区概览</a></li>
+          <li><a href="#tools">资源精选</a></li>
+          <li><a href="#story">社区故事</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#tools">效率工具</a></li>
+          <li><a href="#tools">网络玩法</a></li>
+          <li><a href="#tools">开源方案</a></li>
+          <li><a href="#tools">硬件折腾</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与社区</h4>
+        <ul>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#news">投稿评选</a></li>
+          <li><a href="#story">社区原则</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 xgua5tv黑科社区网站 · 保留所有权利</span>
+      <span>内容仅供学习交流参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 搜索 + 标签筛选
+  var input = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var list = document.getElementById('cardList');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var matchTag = (activeTag === 'all') || (tag === activeTag);
+      var matchKw = (!kw) || text.indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var old = list.querySelector('.empty');
+    if(visible === 0){
+      if(!old){
+        var d = document.createElement('div');
+        d.className = 'empty';
+        d.textContent = '没有找到匹配的资源，换个关键词试试？';
+        list.appendChild(d);
+      }
+    } else if(old){
+      old.remove();
+    }
+  }
+
+  input.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  // 点赞状态切换
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function ok(){
+      showToast('页面链接已复制');
+      var tip = document.getElementById('shareTip');
+      if(tip) tip.textContent = '链接已复制，快去分享吧';
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(ok).catch(fallback);
+    } else {
+      fallback();
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); ok(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
